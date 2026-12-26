@@ -1,0 +1,8 @@
+node_modules/
+flow.db
+flow.db-shm
+flow.db-wal
+vault/
+.env
+.env.*
+!.env.example
